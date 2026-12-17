@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="scroll-smooth">
 
-  <head>
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Idollog | 追星生存指南</title>
@@ -12,161 +12,77 @@
       theme: {
         extend: {
           colors: {
-            brandPink: '#E83E8C',     // 主重點色：桃粉色
-            brandGreen: '#48BB78',    // 輔助互動色：青綠色
-            brandLavender: '#F4F3F7', // 柔和背景色：薰衣草灰
-            brandText: '#2D3748',     // 深灰文字
+            y2kCream: '#FBF9F7',
+            y2kInk: '#3B3E4A',
+            y2kMuted: '#7C8292',
+            y2kPink: '#F2B6C6',
+            y2kPinkSoft: '#FDE8EE',
+            y2kBlue: '#B8DCF0',
+            y2kLine: '#E6E8EF',
           }
         }
       }
     }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* 確保手機版絕對不會左右破版捲動 */
     html, body {
+      background-color: #FBF9F7;
+      color: #3B3E4A;
+      font-family: 'Noto Sans TC', sans-serif;
+      line-height: 1.7;
       overflow-x: hidden;
       max-width: 100%;
     }
+    .font-y2k {
+      font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+    }
+    ::selection {
+      background-color: #F2B6C6;
+      color: #3B3E4A;
+    }
   </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  html, body {
-    background-color: #FBF9F7;
-    color: #3B3E4A;
-    font-family: 'Noto Sans TC', sans-serif;
-    line-height: 1.7;
-    overflow-x: hidden;
-  }
-  .font-y2k {
-    font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
-  }
-  /* 覆蓋 Hero 主視覺原本的深紫漸層，改為柔和馬卡龍卡片感 */
-  main > section:first-of-type {
-    background: linear-gradient(180deg, #FDE8EE 0%, #FBF9F7 100%) !important;
-    color: #3B3E4A !important;
-    border: 1px solid #E6E8EF;
-    border-radius: 20px;
-    margin: 24px 16px 32px;
-    padding: 48px 20px !important;
-  }
+</head>
 
-  main > section:first-of-type span {
-    background-color: #B8DCF0 !important;
-    color: #3B3E4A !important;
-    border: 1px solid #3B3E4A;
-  }
+<body class="antialiased bg-y2kCream text-y2kInk">
+  <!-- 1. 導覽列 -->
+  <header class="sticky top-0 z-30 bg-[#FBF9F7]/90 backdrop-blur border-b border-y2kLine">
+    <div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between flex-wrap gap-3">
+      <a href="#top" class="font-y2k inline-flex items-center px-4 py-1.5 rounded-full bg-y2kPink text-y2kInk text-xl font-semibold border-[1.5px] border-y2kInk hover:opacity-90 transition">
+        Idollog
+      </a>
 
-  /* 統一中間內容卡片樣式 */
-  main section,
-  main article,
-  main .card {
-    background-color: #FFFFFF;
-    border: 1px solid #E6E8EF;
-    border-radius: 20px;
-    padding: 24px;
-    margin-bottom: 32px;
-    box-shadow: none;
-  }
+      <nav aria-label="主導覽列" class="flex items-center flex-wrap gap-2">
+        <a href="#top" class="px-3.5 py-1.5 rounded-full bg-white border border-y2kLine text-y2kInk text-sm font-medium hover:bg-y2kPinkSoft transition">首頁</a>
+        <a href="#venues" class="px-3.5 py-1.5 rounded-full bg-white border border-y2kLine text-y2kInk text-sm font-medium hover:bg-y2kPinkSoft transition">場館攻略</a>
+        <a href="#ticketing" class="px-3.5 py-1.5 rounded-full bg-white border border-y2kLine text-y2kInk text-sm font-medium hover:bg-y2kPinkSoft transition">搶票指南</a>
+        <a href="#gear" class="px-3.5 py-1.5 rounded-full bg-white border border-y2kLine text-y2kInk text-sm font-medium hover:bg-y2kPinkSoft transition">現場裝備</a>
+        <a href="#about" class="px-3.5 py-1.5 rounded-full bg-white border border-y2kLine text-y2kInk text-sm font-medium hover:bg-y2kPinkSoft transition">關於本站</a>
+        <a href="#w11-firebase-test" class="px-3.5 py-1.5 rounded-full bg-y2kBlue border-[1.5px] border-y2kInk text-y2kInk text-sm font-medium hover:opacity-90 transition">活動測試區</a>
+      </nav>
+    </div>
+  </header>
 
-  main h1 {
-    font-size: 28px;
-    font-weight: 700;
-    color: #3B3E4A !important;
-  }
-
-  main h2 {
-    font-size: 20px;
-    font-weight: 600;
-    color: #3B3E4A !important;
-  }
-
-  main p,
-  main li {
-    color: #3B3E4A;
-    line-height: 1.7;
-  }
-
-  @media (max-width: 640px) {
-    main h1 {
-      font-size: 24px;
-    }
-    main > section:first-of-type {
-      margin: 16px 12px 24px;
-      padding: 36px 16px !important;
-    }
-    main section,
-    main article,
-    main .card {
-      padding: 20px;
-      margin-bottom: 24px;
-    }
-  }
-  ::selection {
-    background-color: #F2B6C6;
-    color: #3B3E4A;
-  }
-
-  main > section:first-of-type p,
-  main > section:first-of-type span:not([class*="badge"]),
-  main p {
-    color: #3B3E4A !important;
-    opacity: 1 !important;
-  }
-
-  main > section:first-of-type a[href="#venues"] {
-    background-color: #F2B6C6 !important;
-    color: #3B3E4A !important;
-    border: 1.5px solid #3B3E4A;
-    border-radius: 9999px;
-  }
-
-   main > section:not(:first-of-type) a[href="#venues"] {
-    background-color: #FBF9F7 !important;
-    border: 1px solid #E6E8EF !important;
-    border-radius: 20px !important;
-  }
-
-</style>
-
-  </head>
-<header style="position:sticky;top:0;z-index:30;background:rgba(251,249,247,0.92);backdrop-filter:blur(8px);border-bottom:1px solid #E6E8EF;">
-  <div style="max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-    <a href="#top" class="font-y2k" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#3B3E4A;font-size:20px;font-weight:600;padding:6px 14px;border-radius:9999px;background:#F2B6C6;border:1.5px solid #3B3E4A;">
-      <span>Idollog</span>
-    </a>
-
-    <nav aria-label="主導覽列" style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">
-      <a href="#top" style="text-decoration:none;color:#3B3E4A;background:#FFFFFF;border:1px solid #E6E8EF;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">首頁</a>
-      <a href="#venues" style="text-decoration:none;color:#3B3E4A;background:#FFFFFF;border:1px solid #E6E8EF;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">場館攻略</a>
-      <a href="#ticketing" style="text-decoration:none;color:#3B3E4A;background:#FFFFFF;border:1px solid #E6E8EF;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">搶票指南</a>
-      <a href="#gear" style="text-decoration:none;color:#3B3E4A;background:#FFFFFF;border:1px solid #E6E8EF;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">現場裝備</a>
-      <a href="#about" style="text-decoration:none;color:#3B3E4A;background:#FFFFFF;border:1px solid #E6E8EF;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">關於本站</a>
-      <a href="#w11-firebase-test" style="text-decoration:none;color:#3B3E4A;background:#B8DCF0;border:1.5px solid #3B3E4A;border-radius:9999px;padding:6px 14px;font-size:14px;font-weight:500;">活動測試區</a>
-    </nav>
-  </div>
-</header>
-
-
-  <main id="top">
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-5 py-6 space-y-10">
     <!-- 2. 主視覺 (Hero Section) -->
-    <section class="relative bg-gradient-to-br from-purple-900 via-pink-800 to-brandPink text-white py-20 px-4">
-      <div class="max-w-3xl mx-auto text-center space-y-6">
-        <span class="inline-block bg-white/20 backdrop-blur-sm text-white text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">
+    <section class="rounded-[20px] border border-y2kLine bg-gradient-to-b from-y2kPinkSoft to-y2kCream px-5 py-14 sm:py-20 text-center">
+      <div class="max-w-3xl mx-auto space-y-6">
+        <span class="inline-block bg-y2kBlue text-y2kInk text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full border-[1.5px] border-y2kInk">
           🎤 演唱會追星族必備工具箱
         </span>
-        
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+
+        <h1 class="font-y2k text-3xl sm:text-5xl font-bold tracking-tight leading-tight text-y2kInk">
           Idollog 追星生存指南
         </h1>
-        
-        <p class="text-base sm:text-xl text-pink-100 max-w-2xl mx-auto leading-relaxed">
+
+        <p class="text-base sm:text-lg text-y2kInk max-w-2xl mx-auto leading-relaxed">
           收錄演唱會搶票技巧、各大場館視野避坑與散場交通指南
         </p>
-        
-        <div class="pt-4">
-          <a href="#venues" class="inline-block bg-brandPink hover:bg-pink-600 text-white font-bold text-base sm:text-lg px-8 py-4 rounded-full shadow-lg border-2 border-white/30 transition transform hover:-translate-y-0.5">
+
+        <div class="pt-2">
+          <a href="#venues" class="inline-block bg-y2kPink text-y2kInk font-semibold text-base sm:text-lg px-8 py-3.5 rounded-full border-[1.5px] border-y2kInk hover:-translate-y-0.5 transition">
             探索場館攻略 ↓
           </a>
         </div>
@@ -174,69 +90,67 @@
     </section>
 
     <!-- 3. 三大核心服務 -->
-    <section class="py-16 px-4 max-w-5xl mx-auto">
-      <div class="text-center mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-brandText">三大核心服務</h2>
-        <p class="text-gray-500 mt-2 text-sm sm:text-base">從搶票前夕到進場應援，陪你搞定每一場線下演出</p>
+    <section class="rounded-[20px] bg-white border border-y2kLine p-6 sm:p-10">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-y2kInk">三大核心服務</h2>
+        <p class="text-y2kMuted mt-2 text-sm sm:text-base">從搶票前夕到進場應援，陪你搞定每一場線下演出</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         <!-- 卡片 1 -->
-        <a href="#venues" class="group block bg-brandLavender rounded-2xl p-6 border border-transparent hover:border-brandPink/40 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-xl bg-brandPink/10 text-brandPink flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+        <a href="#venues" class="group block bg-y2kCream rounded-[20px] p-6 border border-y2kLine hover:border-y2kInk transition">
+          <div class="w-12 h-12 rounded-2xl bg-y2kPinkSoft border border-y2kLine flex items-center justify-center text-2xl mb-4 group-hover:scale-105 transition">
             🏟️
           </div>
-          <h3 class="text-xl font-bold text-brandText group-hover:text-brandPink transition">場館攻略</h3>
-          <p class="text-gray-600 mt-2 text-sm sm:text-base leading-relaxed">
+          <h3 class="text-lg font-bold text-y2kInk">場館攻略</h3>
+          <p class="text-y2kMuted mt-2 text-sm leading-relaxed">
             各大場館實測視野與避坑指南。
           </p>
-          <span class="inline-block mt-4 text-sm font-semibold text-brandPink">前往查看 →</span>
+          <span class="inline-block mt-4 text-sm font-semibold text-y2kInk">前往查看 →</span>
         </a>
 
         <!-- 卡片 2 -->
-        <a href="#ticketing" class="group block bg-brandLavender rounded-2xl p-6 border border-transparent hover:border-brandPink/40 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-xl bg-brandPink/10 text-brandPink flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+        <a href="#ticketing" class="group block bg-y2kCream rounded-[20px] p-6 border border-y2kLine hover:border-y2kInk transition">
+          <div class="w-12 h-12 rounded-2xl bg-y2kBlue/40 border border-y2kLine flex items-center justify-center text-2xl mb-4 group-hover:scale-105 transition">
             🎫
           </div>
-          <h3 class="text-xl font-bold text-brandText group-hover:text-brandPink transition">搶票秘笈</h3>
-          <p class="text-gray-600 mt-2 text-sm sm:text-base leading-relaxed">
+          <h3 class="text-lg font-bold text-y2kInk">搶票秘笈</h3>
+          <p class="text-y2kMuted mt-2 text-sm leading-relaxed">
             各大售票平台實戰流程與技巧。
           </p>
-          <span class="inline-block mt-4 text-sm font-semibold text-brandPink">前往查看 →</span>
+          <span class="inline-block mt-4 text-sm font-semibold text-y2kInk">前往查看 →</span>
         </a>
 
         <!-- 卡片 3 -->
-        <a href="#gear" class="group block bg-brandLavender rounded-2xl p-6 border border-transparent hover:border-brandPink/40 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-xl bg-brandPink/10 text-brandPink flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+        <a href="#gear" class="group block bg-y2kCream rounded-[20px] p-6 border border-y2kLine hover:border-y2kInk transition">
+          <div class="w-12 h-12 rounded-2xl bg-y2kPinkSoft border border-y2kLine flex items-center justify-center text-2xl mb-4 group-hover:scale-105 transition">
             🎒
           </div>
-          <h3 class="text-xl font-bold text-brandText group-hover:text-brandPink transition">進場準備</h3>
-          <p class="text-gray-600 mt-2 text-sm sm:text-base leading-relaxed">
+          <h3 class="text-lg font-bold text-y2kInk">進場準備</h3>
+          <p class="text-y2kMuted mt-2 text-sm leading-relaxed">
             追星必備裝備清單與突發狀況應對。
           </p>
-          <span class="inline-block mt-4 text-sm font-semibold text-brandPink">前往查看 →</span>
+          <span class="inline-block mt-4 text-sm font-semibold text-y2kInk">前往查看 →</span>
         </a>
       </div>
     </section>
 
     <!-- 4. 場館攻略區塊 (含分頁切換與外部視野連結) -->
-    <section id="venues" class="py-16 px-4 bg-white border-t border-gray-100">
+    <section id="venues" class="rounded-[20px] bg-white border border-y2kLine p-6 sm:p-10">
       <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-10">
-          <span class="text-xs font-bold uppercase tracking-wider text-brandPink">實測視野與散場避坑</span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-brandText mt-1">🏟️ 場館攻略</h2>
-          <p class="text-gray-500 mt-2 text-sm sm:text-base">點擊下方標籤切換「交通指南」、「推薦視野」與「避雷座位」</p>
+        <div class="text-center mb-8">
+          <span class="inline-block text-xs font-semibold tracking-wider bg-y2kPinkSoft text-y2kInk px-3 py-1 rounded-full border border-y2kLine">實測視野與散場避坑</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-y2kInk mt-3">🏟️ 場館攻略</h2>
+          <p class="text-y2kMuted mt-2 text-sm sm:text-base">點擊下方標籤切換「交通指南」、「推薦視野」與「避雷座位」</p>
         </div>
 
-        <!-- 場館卡片容器 (薰衣草灰底色) -->
-        <div class="bg-brandLavender rounded-2xl p-6 sm:p-8 shadow-sm">
-          <!-- 場館標題與外部按鈕 -->
-          <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-gray-200">
+        <div class="bg-y2kCream rounded-[20px] p-6 sm:p-8 border border-y2kLine">
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-y2kLine">
             <div>
-              <span class="text-xs font-semibold bg-brandPink/10 text-brandPink px-2.5 py-1 rounded-full">熱門場館</span>
-              <h3 class="text-2xl font-bold text-brandText mt-2">臺北小巨蛋 (Arena)</h3>
+              <span class="text-xs font-semibold bg-y2kBlue text-y2kInk px-3 py-1 rounded-full border border-y2kInk">熱門場館</span>
+              <h3 class="text-2xl font-bold text-y2kInk mt-2.5">臺北小巨蛋 (Arena)</h3>
             </div>
-            <a href="https://twconcertview.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brandPink hover:bg-pink-600 text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow transition">
+            <a href="https://twconcertview.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-y2kPink text-y2kInk text-sm font-semibold px-5 py-2.5 rounded-full border-[1.5px] border-y2kInk hover:opacity-90 transition">
               <span>看詳細視野</span>
               <span>↗</span>
             </a>
@@ -244,41 +158,38 @@
 
           <!-- 分頁切換按鈕 -->
           <div class="flex flex-wrap gap-2 pt-6 pb-4">
-            <button onclick="switchTab('transport', event)" class="tab-btn active-tab px-4 py-2 rounded-xl text-sm font-bold bg-brandGreen text-white transition shadow-sm">
+            <button onclick="switchTab('transport', event)" class="tab-btn active-tab px-4 py-2 rounded-full text-sm font-semibold bg-y2kBlue text-y2kInk border-[1.5px] border-y2kInk transition">
               交通指南
             </button>
-            <button onclick="switchTab('recommend', event)" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-gray-600 hover:bg-gray-100 transition">
+            <button onclick="switchTab('recommend', event)" class="tab-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-y2kInk border border-y2kLine hover:bg-y2kPinkSoft transition">
               推薦視野
             </button>
-            <button onclick="switchTab('avoid', event)" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-gray-600 hover:bg-gray-100 transition">
+            <button onclick="switchTab('avoid', event)" class="tab-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-y2kInk border border-y2kLine hover:bg-y2kPinkSoft transition">
               避雷座位
             </button>
           </div>
 
           <!-- 分頁內容區塊 -->
-          <div class="bg-white rounded-xl p-5 sm:p-6 shadow-sm mt-2">
-            <!-- 內容 1: 交通指南 -->
+          <div class="bg-white rounded-[16px] p-5 sm:p-6 border border-y2kLine mt-2">
             <div id="tab-transport" class="tab-content space-y-3">
-              <h4 class="font-bold text-brandText text-lg">🚇 捷運與散場交通攻略</h4>
-              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-gray-600 leading-relaxed">
+              <h4 class="font-bold text-y2kInk text-lg">🚇 捷運與散場交通攻略</h4>
+              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-y2kInk leading-relaxed">
                 <li><strong>捷運搭乘</strong>：搭乘松山新店線至「台北小巨蛋站」2號出口步行即達。</li>
                 <li><strong>散場避坑</strong>：散場時2號出口人潮非常擁擠，建議散場後步行至鄰近的南京三民站或忠孝敦化站搭車，可避開最塞的人潮。</li>
               </ul>
             </div>
 
-            <!-- 內容 2: 推薦視野 -->
             <div id="tab-recommend" class="tab-content hidden space-y-3">
-              <h4 class="font-bold text-brandText text-lg">✨ 推薦視野座位</h4>
-              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-gray-600 leading-relaxed">
+              <h4 class="font-bold text-y2kInk text-lg">✨ 推薦視野座位</h4>
+              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-y2kInk leading-relaxed">
                 <li><strong>特區 (Floor)</strong>：搖滾區前段能超近距離看見偶像，互動感極佳。</li>
                 <li><strong>黃色視野 (25區、26區)</strong>：正對舞台中央，雖然距離稍遠，但能完整欣賞全場燈光應援與走位編排。</li>
               </ul>
             </div>
 
-            <!-- 內容 3: 避雷座位 -->
             <div id="tab-avoid" class="tab-content hidden space-y-3">
-              <h4 class="font-bold text-brandText text-lg">⚠️ 避雷座位注意</h4>
-              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-gray-600 leading-relaxed">
+              <h4 class="font-bold text-y2kInk text-lg">⚠️ 避雷座位注意</h4>
+              <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-y2kInk leading-relaxed">
                 <li><strong>紅/紫二樓靠主舞台兩側</strong>：視線極度容易受到舞台邊緣音響架或道具遮蔽（俗稱視線不良區）。</li>
                 <li><strong>三樓高處</strong>：坡度較陡，有懼高症或需要看清表情者建議搭配 8-10 倍望遠鏡。</li>
               </ul>
@@ -289,81 +200,107 @@
     </section>
 
     <!-- 5. 搶票指南區塊 -->
-    <section id="ticketing" class="py-16 px-4 bg-brandLavender border-t border-gray-100">
-      <div class="max-w-3xl mx-auto">
-        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sm:p-8 space-y-6">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-brandPink">實戰技巧</span>
-            <h2 class="text-2xl font-bold text-brandText mt-1">🎫 搶票指南與實戰避坑</h2>
-          </div>
-          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-            搶票時除了網路速度外，熟練售票系統（如拓元、KKTIX）的購票流程更是關鍵。建議開賣前 10 分鐘登入帳號、先綁定好付款信用卡，並確認身分驗證碼輸入手速！
-          </p>
-          <div class="bg-brandLavender p-4 rounded-xl text-sm text-gray-700">
-            💡 <strong>小撇步</strong>：遇到驗證碼時不要慌張，看清楚大小寫，雙螢幕或手機電腦同時開著更有機會提高搶票成功率。
-          </div>
+    <section id="ticketing" class="rounded-[20px] bg-white border border-y2kLine p-6 sm:p-10">
+      <div class="max-w-3xl mx-auto space-y-5">
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-wider bg-y2kBlue text-y2kInk px-3 py-1 rounded-full border border-y2kLine">實戰技巧</span>
+          <h2 class="text-2xl font-bold text-y2kInk mt-3">🎫 搶票指南與實戰避坑</h2>
+        </div>
+        <p class="text-sm sm:text-base text-y2kInk leading-relaxed">
+          搶票時除了網路速度外，熟練售票系統（如拓元、KKTIX）的購票流程更是關鍵。建議開賣前 10 分鐘登入帳號、先綁定好付款信用卡，並確認身分驗證碼輸入手速！
+        </p>
+        <div class="bg-y2kPinkSoft p-4 rounded-[16px] border border-y2kLine text-sm text-y2kInk">
+          💡 <strong>小撇步</strong>：遇到驗證碼時不要慌張，看清楚大小寫，雙螢幕或手機電腦同時開著更有機會提高搶票成功率。
         </div>
       </div>
     </section>
 
     <!-- 6. 現場必備檢查清單 (Checklist) -->
-    <section id="gear" class="py-16 px-4 bg-white border-t border-gray-100">
+    <section id="gear" class="rounded-[20px] bg-white border border-y2kLine p-6 sm:p-10">
       <div class="max-w-3xl mx-auto">
-        <div class="bg-brandLavender rounded-2xl shadow-sm border border-gray-200 p-6 sm:p-8">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brandPink">出發前再確認一次</span>
-              <h2 class="text-2xl font-bold text-brandText mt-1">✅ 現場必備檢查清單</h2>
-            </div>
-            <div class="flex items-center gap-3">
-              <span id="checklist-counter" class="text-sm font-semibold px-3 py-1 rounded-full bg-white text-brandText shadow-sm">
-                已完成 0 / 5
-              </span>
-              <button onclick="resetChecklist()" class="text-xs text-gray-400 hover:text-brandPink underline transition">
-                全部重設
-              </button>
-            </div>
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+          <div>
+            <span class="inline-block text-xs font-semibold tracking-wider bg-y2kPinkSoft text-y2kInk px-3 py-1 rounded-full border border-y2kLine">出發前再確認一次</span>
+            <h2 class="text-2xl font-bold text-y2kInk mt-3">✅ 現場必備檢查清單</h2>
           </div>
-
-          <p class="text-sm text-gray-500 mb-5">點擊下方項目即可打勾標記，出門前不漏帶任何應援神器！</p>
-
-          <ul id="checklist-items" class="space-y-3">
-            <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 hover:border-brandGreen transition select-none shadow-sm">
-              <div class="check-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center text-white font-bold transition">✓</div>
-              <span class="item-text text-base font-medium text-brandText transition">門票／身分證件</span>
-            </li>
-            <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 hover:border-brandGreen transition select-none shadow-sm">
-              <div class="check-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center text-white font-bold transition">✓</div>
-              <span class="item-text text-base font-medium text-brandText transition">手燈與備用電池</span>
-            </li>
-            <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 hover:border-brandGreen transition select-none shadow-sm">
-              <div class="check-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center text-white font-bold transition">✓</div>
-              <span class="item-text text-base font-medium text-brandText transition">行動電源 + 充電線</span>
-            </li>
-            <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 hover:border-brandGreen transition select-none shadow-sm">
-              <div class="check-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center text-white font-bold transition">✓</div>
-              <span class="item-text text-base font-medium text-brandText transition">8-10 倍望遠鏡</span>
-            </li>
-            <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 hover:border-brandGreen transition select-none shadow-sm">
-              <div class="check-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center text-white font-bold transition">✓</div>
-              <span class="item-text text-base font-medium text-brandText transition">喉糖潤唇膏</span>
-            </li>
-          </ul>
+          <div class="flex items-center gap-3">
+            <span id="checklist-counter" class="text-sm font-semibold px-3.5 py-1 rounded-full bg-y2kCream border border-y2kLine text-y2kInk">
+              已完成 0 / 5
+            </span>
+            <button onclick="resetChecklist()" class="text-xs text-y2kMuted hover:text-y2kInk underline transition">
+              全部重設
+            </button>
+          </div>
         </div>
+
+        <p class="text-sm text-y2kMuted mb-5">點擊下方項目即可打勾標記，出門前不漏帶任何應援神器！</p>
+
+        <ul id="checklist-items" class="space-y-3">
+          <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-[16px] bg-y2kCream border border-y2kLine hover:border-y2kInk transition select-none">
+            <div class="check-box w-6 h-6 rounded-md border-[1.5px] border-y2kMuted bg-white flex items-center justify-center text-y2kInk font-bold transition">✓</div>
+            <span class="item-text text-base font-medium text-y2kInk transition">門票／身分證件</span>
+          </li>
+          <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-[16px] bg-y2kCream border border-y2kLine hover:border-y2kInk transition select-none">
+            <div class="check-box w-6 h-6 rounded-md border-[1.5px] border-y2kMuted bg-white flex items-center justify-center text-y2kInk font-bold transition">✓</div>
+            <span class="item-text text-base font-medium text-y2kInk transition">手燈與備用電池</span>
+          </li>
+          <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-[16px] bg-y2kCream border border-y2kLine hover:border-y2kInk transition select-none">
+            <div class="check-box w-6 h-6 rounded-md border-[1.5px] border-y2kMuted bg-white flex items-center justify-center text-y2kInk font-bold transition">✓</div>
+            <span class="item-text text-base font-medium text-y2kInk transition">行動電源 + 充電線</span>
+          </li>
+          <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-[16px] bg-y2kCream border border-y2kLine hover:border-y2kInk transition select-none">
+            <div class="check-box w-6 h-6 rounded-md border-[1.5px] border-y2kMuted bg-white flex items-center justify-center text-y2kInk font-bold transition">✓</div>
+            <span class="item-text text-base font-medium text-y2kInk transition">8-10 倍望遠鏡</span>
+          </li>
+          <li onclick="toggleCheck(this)" class="checklist-row cursor-pointer flex items-center gap-4 p-4 rounded-[16px] bg-y2kCream border border-y2kLine hover:border-y2kInk transition select-none">
+            <div class="check-box w-6 h-6 rounded-md border-[1.5px] border-y2kMuted bg-white flex items-center justify-center text-y2kInk font-bold transition">✓</div>
+            <span class="item-text text-base font-medium text-y2kInk transition">喉糖潤唇膏</span>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- 7. 關於本站區塊 -->
-    <section id="about" class="py-16 px-4 bg-gradient-to-br from-purple-900 via-pink-800 to-brandPink text-white text-center">
-      <div class="max-w-2xl mx-auto space-y-6">
-        <h2 class="text-2xl sm:text-3xl font-bold">關於本站</h2>
-        <p class="text-pink-100 text-sm sm:text-base leading-relaxed">
+    <section id="about" class="rounded-[20px] bg-y2kPinkSoft border border-y2kLine p-8 sm:p-12 text-center">
+      <div class="max-w-2xl mx-auto space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-bold text-y2kInk">關於本站</h2>
+        <p class="text-y2kInk text-sm sm:text-base leading-relaxed">
           Idollog 是一個專為演唱會追星族打造的生存指南網站。希望透過真實的場館視野、交通與搶票經驗分享，陪伴每一位追星人順利抵達現場，見到最想見的人！
         </p>
         <div class="pt-2">
-          <span class="text-xs text-pink-200">2026 Idollog 你的追星好夥伴</span>
+          <span class="inline-block text-xs font-medium text-y2kMuted bg-white px-3.5 py-1 rounded-full border border-y2kLine">2026 Idollog 你的追星好夥伴</span>
         </div>
       </div>
+    </section>
+
+    <!-- 8. Firestore 測試區塊 -->
+    <section id="w11-firebase-test" class="max-w-2xl mx-auto rounded-[20px] border border-y2kLine bg-white p-6 sm:p-8 text-y2kInk">
+      <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
+        <h2 class="text-xl font-semibold m-0 text-y2kInk">Firestore 活動紀錄測試</h2>
+        <span class="font-y2k text-xs font-medium px-3 py-1 rounded-full bg-y2kBlue text-y2kInk border border-y2kLine">events</span>
+      </div>
+
+      <form id="w11-event-form" class="grid gap-3">
+        <input id="w11-title" type="text" placeholder="活動名稱（必填）" class="px-3.5 py-2.5 border border-y2kLine rounded-[14px] bg-y2kCream text-y2kInk text-sm outline-none focus:border-y2kInk" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <input id="w11-date" type="date" class="px-3.5 py-2.5 border border-y2kLine rounded-[14px] bg-y2kCream text-y2kInk text-sm outline-none focus:border-y2kInk" />
+          <select id="w11-type" class="px-3.5 py-2.5 border border-y2kLine rounded-[14px] bg-y2kCream text-y2kInk text-sm outline-none focus:border-y2kInk">
+            <option value="concert">concert</option>
+            <option value="fanmeeting">fanmeeting</option>
+            <option value="popup">popup</option>
+            <option value="other">other</option>
+          </select>
+        </div>
+        <input id="w11-venue" type="text" placeholder="場地（必填，例如：台北小巨蛋）" class="px-3.5 py-2.5 border border-y2kLine rounded-[14px] bg-y2kCream text-y2kInk text-sm outline-none focus:border-y2kInk" />
+
+        <div class="flex flex-wrap gap-2.5 mt-1">
+          <button type="submit" class="px-5 py-2.5 rounded-full bg-y2kPink text-y2kInk border-[1.5px] border-y2kInk text-sm font-medium cursor-pointer hover:opacity-90 transition">新增測試資料</button>
+          <button type="button" id="w11-load-btn" class="px-5 py-2.5 rounded-full bg-y2kBlue text-y2kInk border-[1.5px] border-y2kInk text-sm font-medium cursor-pointer hover:opacity-90 transition">讀取 events</button>
+        </div>
+      </form>
+
+      <p id="w11-status" class="mt-4 px-3.5 py-2.5 rounded-[14px] bg-y2kCream border border-y2kLine text-sm text-y2kMuted leading-relaxed">尚未執行操作。</p>
+      <ul id="w11-list" class="mt-3 pl-5 list-disc text-sm text-y2kInk leading-relaxed"></ul>
     </section>
   </main>
 
@@ -371,22 +308,16 @@
   <script>
     /* 場館分頁切換功能 */
     function switchTab(tabId, event) {
-      // 隱藏所有分頁內容
       document.querySelectorAll('.tab-content').forEach(content => {
         content.classList.add('hidden');
       });
-      // 顯示點擊的對應分頁
       document.getElementById('tab-' + tabId).classList.remove('hidden');
 
-      // 移除所有按鈕的高亮樣式
       document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('bg-brandGreen', 'text-white', 'shadow-sm', 'active-tab');
-        btn.classList.add('bg-white', 'text-gray-600', 'hover:bg-gray-100');
+        btn.className = 'tab-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-y2kInk border border-y2kLine hover:bg-y2kPinkSoft transition';
       });
 
-      // 為點擊的按鈕加上青綠色高亮
-      event.currentTarget.classList.remove('bg-white', 'text-gray-600', 'hover:bg-gray-100');
-      event.currentTarget.classList.add('bg-brandGreen', 'text-white', 'shadow-sm', 'active-tab');
+      event.currentTarget.className = 'tab-btn active-tab px-4 py-2 rounded-full text-sm font-semibold bg-y2kBlue text-y2kInk border-[1.5px] border-y2kInk transition';
     }
 
     /* Checklist 點擊打勾功能 */
@@ -396,19 +327,19 @@
       const text = row.querySelector('.item-text');
 
       if (isChecked) {
-        row.classList.add('bg-green-50/65', 'border-brandGreen');
-        row.classList.remove('border-gray-200', 'bg-white');
-        box.classList.add('bg-brandGreen', 'border-brandGreen');
-        box.classList.remove('border-gray-300');
-        text.classList.add('line-through', 'text-gray-400');
-        text.classList.remove('text-brandText');
+        row.classList.add('bg-y2kBlue/25', 'border-y2kInk');
+        row.classList.remove('bg-y2kCream', 'border-y2kLine');
+        box.classList.add('bg-y2kPink', 'border-y2kInk');
+        box.classList.remove('bg-white', 'border-y2kMuted');
+        text.classList.add('line-through', 'text-y2kMuted');
+        text.classList.remove('text-y2kInk');
       } else {
-        row.classList.remove('bg-green-50/65', 'border-brandGreen');
-        row.classList.add('border-gray-200', 'bg-white');
-        box.classList.remove('bg-brandGreen', 'border-brandGreen');
-        box.classList.add('border-gray-300');
-        text.classList.remove('line-through', 'text-gray-400');
-        text.classList.add('text-brandText');
+        row.classList.remove('bg-y2kBlue/25', 'border-y2kInk');
+        row.classList.add('bg-y2kCream', 'border-y2kLine');
+        box.classList.remove('bg-y2kPink', 'border-y2kInk');
+        box.classList.add('bg-white', 'border-y2kMuted');
+        text.classList.remove('line-through', 'text-y2kMuted');
+        text.classList.add('text-y2kInk');
       }
       updateCounter();
     }
@@ -417,15 +348,13 @@
       const total = document.querySelectorAll('.checklist-row').length;
       const checked = document.querySelectorAll('.checklist-row.checked').length;
       const counter = document.getElementById('checklist-counter');
-      counter.textContent = `已完成 ${checked} / ${total}`;
 
       if (checked === total) {
-        counter.classList.add('bg-brandGreen', 'text-white');
-        counter.classList.remove('bg-white', 'text-brandText');
+        counter.className = 'text-sm font-semibold px-3.5 py-1 rounded-full bg-y2kBlue border-[1.5px] border-y2kInk text-y2kInk';
         counter.textContent = `🎉 全部準備完成 (${checked}/${total})`;
       } else {
-        counter.classList.remove('bg-brandGreen', 'text-white');
-        counter.classList.add('bg-white', 'text-brandText');
+        counter.className = 'text-sm font-semibold px-3.5 py-1 rounded-full bg-y2kCream border border-y2kLine text-y2kInk';
+        counter.textContent = `已完成 ${checked} / ${total}`;
       }
     }
 
@@ -436,108 +365,78 @@
     }
   </script>
 
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getFirestore, collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-<script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-  import { getFirestore, collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+    const firebaseConfig = {
+      apiKey: "AIzaSyA6PbYr4AZR984js4b8ZX-YSqOR3xVmZ1k",
+      authDomain: "idollogtest.firebaseapp.com",
+      projectId: "idollogtest",
+      storageBucket: "idollogtest.firebasestorage.app",
+      messagingSenderId: "571018737414",
+      appId: "1:571018737414:web:2726dde99911320c66d087"
+    };
 
-  const firebaseConfig = {
-    apiKey: "AIzaSyA6PbYr4AZR984js4b8ZX-YSqOR3xVmZ1k",
-    authDomain: "idollogtest.firebaseapp.com",
-    projectId: "idollogtest",
-    storageBucket: "idollogtest.firebasestorage.app",
-    messagingSenderId: "571018737414",
-    appId: "1:571018737414:web:2726dde99911320c66d087"
-  };
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const eventsRef = collection(db, "events");
 
-  const app = initializeApp(firebaseConfig);
-  const db = getFirestore(app);
-  const eventsRef = collection(db, "events");
+    const form = document.getElementById("w11-event-form");
+    const loadBtn = document.getElementById("w11-load-btn");
+    const statusEl = document.getElementById("w11-status");
+    const listEl = document.getElementById("w11-list");
 
-  const form = document.getElementById("w11-event-form");
-  const loadBtn = document.getElementById("w11-load-btn");
-  const statusEl = document.getElementById("w11-status");
-  const listEl = document.getElementById("w11-list");
-
-  function showMsg(msg) {
-    statusEl.textContent = msg;
-  }
-
-  function showErr(err) {
-    if (err?.code === "permission-denied") {
-      showMsg("被 Firestore 規則擋下（permission-denied）：目前規則為 allow read, write: if false;，符合安全要求。");
-    } else {
-      showMsg(`錯誤（${err?.code || "unknown"}）：${err?.message || "未知錯誤"}`);
-    }
-  }
-
-  loadBtn.addEventListener("click", async () => {
-    showMsg("讀取中...");
-    try {
-      const snap = await getDocs(eventsRef);
-      listEl.innerHTML = "";
-      snap.forEach((d) => {
-        const item = d.data();
-        const li = document.createElement("li");
-        li.textContent = `[${item.date || ""}] ${item.title || ""} - ${item.venue || ""} (${item.type || ""}, isTest: ${Boolean(item.isTest)})`;
-        listEl.appendChild(li);
-      });
-      showMsg(`讀取完成，共 ${snap.size} 筆。`);
-    } catch (err) {
-      showErr(err);
-    }
-  });
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const title = document.getElementById("w11-title").value.trim();
-    const date = document.getElementById("w11-date").value.trim();
-    const venue = document.getElementById("w11-venue").value.trim();
-    const type = document.getElementById("w11-type").value;
-
-    if (!title || !date || !venue) {
-      showMsg("請填寫必填欄位：活動名稱、日期與場地。");
-      return;
+    function showMsg(msg) {
+      statusEl.textContent = msg;
     }
 
-    showMsg("寫入中...");
-    try {
-      const docRef = await addDoc(eventsRef, { title, date, venue, type, isTest: true });
-      form.reset();
-      showMsg(`新增成功！ID：${docRef.id}`);
-    } catch (err) {
-      showErr(err);
+    function showErr(err) {
+      if (err?.code === "permission-denied") {
+        showMsg("被 Firestore 規則擋下（permission-denied）：目前規則為 allow read, write: if false;，符合安全要求。");
+      } else {
+        showMsg(`錯誤（${err?.code || "unknown"}）：${err?.message || "未知錯誤"}`);
+      }
     }
-  });
-</script>
-<section id="w11-firebase-test" style="max-width:720px;margin:40px auto;padding:24px;border:1px solid #E6E8EF;border-radius:20px;background:#FFFFFF;font-family:'Noto Sans TC',sans-serif;color:#3B3E4A;">
-  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
-    <h2 style="font-size:20px;font-weight:600;margin:0;color:#3B3E4A;">Firestore 活動紀錄測試</h2>
-    <span style="font-family:'Fredoka','Space Grotesk',sans-serif;font-size:12px;font-weight:500;padding:4px 12px;border-radius:9999px;background:#B8DCF0;color:#3B3E4A;border:1px solid #E6E8EF;">events</span>
-  </div>
 
-  <form id="w11-event-form" style="display:grid;gap:12px;">
-    <input id="w11-title" type="text" placeholder="活動名稱（必填）" style="padding:10px 14px;border:1px solid #E6E8EF;border-radius:14px;background:#FBF9F7;color:#3B3E4A;font-size:15px;outline:none;" />
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;">
-      <input id="w11-date" type="date" style="padding:10px 14px;border:1px solid #E6E8EF;border-radius:14px;background:#FBF9F7;color:#3B3E4A;font-size:15px;outline:none;" />
-      <select id="w11-type" style="padding:10px 14px;border:1px solid #E6E8EF;border-radius:14px;background:#FBF9F7;color:#3B3E4A;font-size:15px;outline:none;">
-        <option value="concert">concert</option>
-        <option value="fanmeeting">fanmeeting</option>
-        <option value="popup">popup</option>
-        <option value="other">other</option>
-      </select>
-    </div>
-    <input id="w11-venue" type="text" placeholder="場地（必填，例如：台北小巨蛋）" style="padding:10px 14px;border:1px solid #E6E8EF;border-radius:14px;background:#FBF9F7;color:#3B3E4A;font-size:15px;outline:none;" />
+    loadBtn.addEventListener("click", async () => {
+      showMsg("讀取中...");
+      try {
+        const snap = await getDocs(eventsRef);
+        listEl.innerHTML = "";
+        snap.forEach((d) => {
+          const item = d.data();
+          const li = document.createElement("li");
+          li.textContent = `[${item.date || ""}] ${item.title || ""} - ${item.venue || ""} (${item.type || ""}, isTest: ${Boolean(item.isTest)})`;
+          listEl.appendChild(li);
+        });
+        showMsg(`讀取完成，共 ${snap.size} 筆。`);
+      } catch (err) {
+        showErr(err);
+      }
+    });
 
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;">
-      <button type="submit" style="padding:10px 20px;border-radius:9999px;background:#F2B6C6;color:#3B3E4A;border:1.5px solid #3B3E4A;font-size:14px;font-weight:500;cursor:pointer;">新增測試資料</button>
-      <button type="button" id="w11-load-btn" style="padding:10px 20px;border-radius:9999px;background:#B8DCF0;color:#3B3E4A;border:1.5px solid #3B3E4A;font-size:14px;font-weight:500;cursor:pointer;">讀取 events</button>
-    </div>
-  </form>
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const title = document.getElementById("w11-title").value.trim();
+      const date = document.getElementById("w11-date").value.trim();
+      const venue = document.getElementById("w11-venue").value.trim();
+      const type = document.getElementById("w11-type").value;
 
-  <p id="w11-status" style="margin-top:16px;padding:10px 14px;border-radius:14px;background:#FBF9F7;border:1px solid #E6E8EF;font-size:14px;color:#7C8292;line-height:1.6;">尚未執行操作。</p>
-  <ul id="w11-list" style="margin-top:12px;padding-left:20px;font-size:14px;color:#3B3E4A;line-height:1.7;"></ul>
-</section>
+      if (!title || !date || !venue) {
+        showMsg("請填寫必填欄位：活動名稱、日期與場地。");
+        return;
+      }
 
+      showMsg("寫入中...");
+      try {
+        const docRef = await addDoc(eventsRef, { title, date, venue, type, isTest: true });
+        form.reset();
+        showMsg(`新增成功！ID：${docRef.id}`);
+      } catch (err) {
+        showErr(err);
+      }
+    });
+  </script>
 </body>
 </html>
