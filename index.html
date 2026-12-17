@@ -42,6 +42,68 @@
   .font-y2k {
     font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
   }
+  /* 覆蓋 Hero 主視覺原本的深紫漸層，改為柔和馬卡龍卡片感 */
+  main > section:first-of-type {
+    background: linear-gradient(180deg, #FDE8EE 0%, #FBF9F7 100%) !important;
+    color: #3B3E4A !important;
+    border: 1px solid #E6E8EF;
+    border-radius: 20px;
+    margin: 24px 16px 32px;
+    padding: 48px 20px !important;
+  }
+
+  main > section:first-of-type span {
+    background-color: #B8DCF0 !important;
+    color: #3B3E4A !important;
+    border: 1px solid #3B3E4A;
+  }
+
+  /* 統一中間內容卡片樣式 */
+  main section,
+  main article,
+  main .card {
+    background-color: #FFFFFF;
+    border: 1px solid #E6E8EF;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 32px;
+    box-shadow: none;
+  }
+
+  main h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #3B3E4A !important;
+  }
+
+  main h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3B3E4A !important;
+  }
+
+  main p,
+  main li {
+    color: #3B3E4A;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 640px) {
+    main h1 {
+      font-size: 24px;
+    }
+    main > section:first-of-type {
+      margin: 16px 12px 24px;
+      padding: 36px 16px !important;
+    }
+    main section,
+    main article,
+    main .card {
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+  }
+
 </style>
 
   </head>
@@ -49,7 +111,6 @@
   <div style="max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
     <a href="#top" class="font-y2k" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#3B3E4A;font-size:20px;font-weight:600;padding:6px 14px;border-radius:9999px;background:#F2B6C6;border:1.5px solid #3B3E4A;">
       <span>Idollog</span>
-      
     </a>
 
     <nav aria-label="主導覽列" style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">
