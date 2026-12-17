@@ -7,7 +7,7 @@
 ## 目前進度
 - [x] 完成 Idollog 主視覺與 2026/12–2027/01 雙月追星行事曆（純 HTML/CSS 響應式版）。
 - [x] 建立 `AGENTS.md`、`PROJECT.md`、`README.md` 專案規則與進度文件。
-- [ ] 建立 Firebase 專案與 Firestore `events` 測試集合。
+- [x] 建立 Firebase 專案與 Firestore `events` 測試集合。
 - [ ] 測試新增與讀取一筆測試資料，並檢查必填欄位錯誤訊息。
-- [ ] 確認 Firestore Security Rules 非完全開放。
+- [x] 確認 Firestore Security Rules 非完全開放。
 - [ ] 提交原型版本供第 12 週接續開發。
