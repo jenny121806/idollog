@@ -108,15 +108,24 @@
     color: #3B3E4A;
   }
 
-  main > section:first-of-type {
-    overflow: hidden;
+  main > section:first-of-type p,
+  main > section:first-of-type span:not([class*="badge"]),
+  main p {
+    color: #3B3E4A !important;
+    opacity: 1 !important;
   }
 
-  main a[href="#venues"] {
+  main > section:first-of-type a[href="#venues"] {
     background-color: #F2B6C6 !important;
     color: #3B3E4A !important;
     border: 1.5px solid #3B3E4A;
     border-radius: 9999px;
+  }
+
+  main > section:not(:first-of-type) a[href="#venues"] {
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
   }
 
 </style>
