@@ -335,26 +335,7 @@
       });
     }
   </script>
-<section id="w11-firebase-test" style="max-width:720px;margin:32px auto;padding:20px;border:1px solid #e4e4e7;border-radius:12px;background:#fff;">
-  <h2 style="font-size:18px;font-weight:700;margin-bottom:12px;">W11 Firestore 測試區（events）</h2>
-  <form id="w11-event-form" style="display:grid;gap:10px;">
-    <input id="w11-title" type="text" placeholder="活動名稱（必填）" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
-    <input id="w11-date" type="date" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
-    <input id="w11-venue" type="text" placeholder="場地（必填，例如：台北小巨蛋）" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
-    <select id="w11-type" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;">
-      <option value="concert">concert</option>
-      <option value="fanmeeting">fanmeeting</option>
-      <option value="popup">popup</option>
-      <option value="other">other</option>
-    </select>
-    <div style="display:flex;gap:8px;margin-top:4px;">
-      <button type="submit" style="padding:8px 14px;border-radius:8px;background:#18181b;color:#fff;font-weight:600;">新增測試資料</button>
-      <button type="button" id="w11-load-btn" style="padding:8px 14px;border-radius:8px;background:#e4e4e7;color:#18181b;font-weight:600;">讀取 events</button>
-    </div>
-  </form>
-  <p id="w11-status" style="margin-top:12px;font-size:14px;color:#3f3f46;">尚未執行操作。</p>
-  <ul id="w11-list" style="margin-top:8px;padding-left:20px;font-size:14px;"></ul>
-</section>
+
 
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
