@@ -335,6 +335,100 @@
       });
     }
   </script>
+<section id="w11-firebase-test" style="max-width:720px;margin:32px auto;padding:20px;border:1px solid #e4e4e7;border-radius:12px;background:#fff;">
+  <h2 style="font-size:18px;font-weight:700;margin-bottom:12px;">W11 Firestore 測試區（events）</h2>
+  <form id="w11-event-form" style="display:grid;gap:10px;">
+    <input id="w11-title" type="text" placeholder="活動名稱（必填）" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
+    <input id="w11-date" type="date" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
+    <input id="w11-venue" type="text" placeholder="場地（必填，例如：台北小巨蛋）" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;" />
+    <select id="w11-type" style="padding:8px;border:1px solid #d4d4d8;border-radius:8px;">
+      <option value="concert">concert</option>
+      <option value="fanmeeting">fanmeeting</option>
+      <option value="popup">popup</option>
+      <option value="other">other</option>
+    </select>
+    <div style="display:flex;gap:8px;margin-top:4px;">
+      <button type="submit" style="padding:8px 14px;border-radius:8px;background:#18181b;color:#fff;font-weight:600;">新增測試資料</button>
+      <button type="button" id="w11-load-btn" style="padding:8px 14px;border-radius:8px;background:#e4e4e7;color:#18181b;font-weight:600;">讀取 events</button>
+    </div>
+  </form>
+  <p id="w11-status" style="margin-top:12px;font-size:14px;color:#3f3f46;">尚未執行操作。</p>
+  <ul id="w11-list" style="margin-top:8px;padding-left:20px;font-size:14px;"></ul>
+</section>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+  import { getFirestore, collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyA6PbYr4AZR984js4b8ZX-YSqOR3xVmZ1k",
+    authDomain: "idollogtest.firebaseapp.com",
+    projectId: "idollogtest",
+    storageBucket: "idollogtest.firebasestorage.app",
+    messagingSenderId: "571018737414",
+    appId: "1:571018737414:web:2726dde99911320c66d087"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  const eventsRef = collection(db, "events");
+
+  const form = document.getElementById("w11-event-form");
+  const loadBtn = document.getElementById("w11-load-btn");
+  const statusEl = document.getElementById("w11-status");
+  const listEl = document.getElementById("w11-list");
+
+  function showMsg(msg) {
+    statusEl.textContent = msg;
+  }
+
+  function showErr(err) {
+    if (err?.code === "permission-denied") {
+      showMsg("被 Firestore 規則擋下（permission-denied）：目前規則為 allow read, write: if false;，符合安全要求。");
+    } else {
+      showMsg(`錯誤（${err?.code || "unknown"}）：${err?.message || "未知錯誤"}`);
+    }
+  }
+
+  loadBtn.addEventListener("click", async () => {
+    showMsg("讀取中...");
+    try {
+      const snap = await getDocs(eventsRef);
+      listEl.innerHTML = "";
+      snap.forEach((d) => {
+        const item = d.data();
+        const li = document.createElement("li");
+        li.textContent = `[${item.date || ""}] ${item.title || ""} - ${item.venue || ""} (${item.type || ""}, isTest: ${Boolean(item.isTest)})`;
+        listEl.appendChild(li);
+      });
+      showMsg(`讀取完成，共 ${snap.size} 筆。`);
+    } catch (err) {
+      showErr(err);
+    }
+  });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const title = document.getElementById("w11-title").value.trim();
+    const date = document.getElementById("w11-date").value.trim();
+    const venue = document.getElementById("w11-venue").value.trim();
+    const type = document.getElementById("w11-type").value;
+
+    if (!title || !date || !venue) {
+      showMsg("請填寫必填欄位：活動名稱、日期與場地。");
+      return;
+    }
+
+    showMsg("寫入中...");
+    try {
+      const docRef = await addDoc(eventsRef, { title, date, venue, type, isTest: true });
+      form.reset();
+      showMsg(`新增成功！ID：${docRef.id}`);
+    } catch (err) {
+      showErr(err);
+    }
+  });
+</script>
 
 </body>
 </html>
